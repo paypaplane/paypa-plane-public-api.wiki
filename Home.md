@@ -48,15 +48,15 @@ There are two key data objects/models to consider when interacting with Paypa Pl
 To assist in getting started with Paypa Plane's Public APIs, a Postman collection is available to demonstrate how the various API calls are made and the required payloads needed as a minimum to execute the calls.
 
 1. Download and install the [Postman](https://www.getpostman.com/) application.
-1. Download and import both _collection_ and _environment_ JSON files into _Postman_.
+1. Download both the _collection_ and _environment_ JSON files from this repository and import them into _Postman_.
 1. Switch to the `Paypa Plane Public API /v1.0` environment and update the `bearerToken` and `apiUrl` environment variables to match your target.
 
     <kbd>![2019-09-24_1155](https://user-images.githubusercontent.com/5975946/65475311-76395000-dec2-11e9-91eb-35ac90d01688.png)</kbd>
 
 1. Update the `accountId` and `siteId` references in the body of the `payment-requests` POST call.
 
-    > NOTE: The `accountId` and `siteId` values can be retrieved from the Paypa Plane Admin site.
+    > NOTE: The `accountId` and `siteId` values can be retrieved from within the Paypa Plane Admin console.
 
     <kbd>![2019-09-24_1158](https://user-images.githubusercontent.com/5975946/65475400-c6b0ad80-dec2-11e9-88d6-0bcc2234f084.png)</kbd>
 
-1. Step through each request in the order provided to explore the available public APIs.
+1. Step through each request in the imported collection within _Postman_ to explore the available public APIs.
