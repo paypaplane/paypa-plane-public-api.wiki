@@ -1,5 +1,3 @@
-# A guide to Paypa Plane's Public APIs
-
 This repository contains:
 
 1. Explanations around Paypa Plane's Public APIs
