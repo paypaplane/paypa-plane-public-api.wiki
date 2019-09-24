@@ -1,0 +1,62 @@
+# A guide to Paypa Plane's Public APIs
+
+This repository contains:
+
+1. Explanations around Paypa Plane's Public APIs
+1. An overview of Paypa Plane's data objects/models behind the APIs
+1. Sample Postman collections to help get started with Paypa Plane's Public APIs
+
+## Paypa Plane's Public APIs
+
+The APIs provide a way to interact with Paypa Plane's systems by viewing and modifying the following items:
+
+1. Event subscriptions
+
+   The webhooks of external systems that will receive notifications about certain events.
+
+1. Payment requests
+
+   The central item that holds information about a customer's agreement and payment arrangement.
+
+1. Customers
+
+   The end users engaged with a payment request.
+
+## Data Objects/Models
+
+There are two key data objects/models to consider when interacting with Paypa Plane's systems:
+
+1. Customers
+
+    The customer object holds details about the person agreeing to a payment request. This includes:
+
+   * Names
+   * Addresses
+   * Phone numbers
+
+    <kbd>![2019-09-24_1142a](https://user-images.githubusercontent.com/5975946/65474794-76385080-dec0-11e9-83d0-7cca1b1c0b95.png)</kbd>
+
+2. Payment requests
+
+    The payment request object holds details about the payment arangement, agreement details and terms, payment methods and other related details. This includes:
+
+   * Payment schedule and terms - i.e. amount, duration, frequency, etc
+   * Chosen payment method - i.e. VISA, Mastercard, bank transfer, etc
+
+    <kbd>![2019-09-24_1142b](https://user-images.githubusercontent.com/5975946/65474793-76385080-dec0-11e9-96a4-c1365c34917f.png)</kbd>
+
+## Postman Collections
+
+To assist in getting started with Paypa Plane's Public APIs, a [Postman](https://www.getpostman.com/) collection is available to demonstrate how the various API calls are made and the required payloads needed as a minimum to execute the calls.
+
+1. Download and install the _Postman_ application.
+1. Download and import both _collection_ and _environment_ JSON files into _Postman_.
+1. Update the environment variables in _Postman_ and set the `bearerToken` and `apiUrl` variables to their correct values.
+
+    <kbd>![2019-09-24_1155](https://user-images.githubusercontent.com/5975946/65475311-76395000-dec2-11e9-91eb-35ac90d01688.png)</kbd>
+
+2. Update the `accountId` and `siteId` references in the body of the `payment-requests` POST call.
+
+    > NOTE: The `accountId` and `siteId` values can be retrieved from the Paypa Plane Admin site.
+
+    <kbd>![2019-09-24_1158](https://user-images.githubusercontent.com/5975946/65475400-c6b0ad80-dec2-11e9-88d6-0bcc2234f084.png)</kbd>
