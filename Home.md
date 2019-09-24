@@ -45,9 +45,9 @@ There are two key data objects/models to consider when interacting with Paypa Pl
 
 ## Postman Collections
 
-To assist in getting started with Paypa Plane's Public APIs, a [Postman](https://www.getpostman.com/) collection is available to demonstrate how the various API calls are made and the required payloads needed as a minimum to execute the calls.
+To assist in getting started with Paypa Plane's Public APIs, a Postman collection is available to demonstrate how the various API calls are made and the required payloads needed as a minimum to execute the calls.
 
-1. Download and install the _Postman_ application.
+1. Download and install the [Postman](https://www.getpostman.com/) application.
 1. Download and import both _collection_ and _environment_ JSON files into _Postman_.
 1. Switch to the `Paypa Plane Public API /v1.0` environment and update the `bearerToken` and `apiUrl` environment variables to match your target.
 
