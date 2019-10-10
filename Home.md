@@ -59,4 +59,4 @@ To assist in getting started with Paypa Plane's Public APIs, a Postman collectio
 
 1. Step through each request in the imported collection within _Postman_ to explore the available public APIs.
 
-An online reference to the _Postman_ collection can also be found here: [Postman: Paypa Plane Public API /v1.0](https://documenter.getpostman.com/view/6386719/SVn2PwBv)
+An online reference to the _Postman_ collection can also be found here: [Postman: Paypa Plane Public API /v1.0](https://documenter.getpostman.com/view/6386719/SVtTzpMi)
