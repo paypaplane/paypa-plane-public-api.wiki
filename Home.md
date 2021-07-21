@@ -48,13 +48,13 @@ There are two key data objects/models to consider when interacting with Paypa Pl
 To assist in getting started with Paypa Plane's Public APIs, a Postman collection is available to demonstrate how the various API calls are made and the required payloads needed as a minimum to execute the calls.
 
 1. Download and install the [Postman](https://www.getpostman.com/) application.
-1. Download both the _collection_ and _environment_ JSON files from this repository and import them into _Postman_.
-1. Switch to the `Paypa Plane Public API /v1.0` environment and update the `bearerToken` and `apiUrl` environment variables to match your target.
+1. Download both the _collection_ and _environment_ JSON files from this repository.
+1. Open _Postman_ and import the above files.
+1. Switch to the `Paypa Plane Public API /v1.0` environment and update the `bearerToken` and `apiUrl` environment variables to match your target. 
+
+    **NOTE:** For testing purposes, please set the `apiUrl` to `https://api.staging.paypaplane.com`.
 
     <kbd>![2019-09-25_0932](https://user-images.githubusercontent.com/5975946/65557656-76dfee00-df77-11e9-95bd-7776f6555d6e.png)</kbd>
 
-1. You will also need to update the `accountGuid` and `siteGuid` environment variables (see screenshot above) before being able to execute the `payment-requests` POST call.
-
-    > NOTE: The `accountGuid` and `siteGuid` values (referenced as `accountId` and `siteId` respectively in the API call) can be retrieved from within the Paypa Plane Admin console.
-
+1. You will also need to update the `accountGuid` and `siteGuid` environment variables (see screenshot above) before being able to execute the `payment-requests` POST call. The `accountGuid` and `siteGuid` values (referenced as `accountId` and `siteId` respectively in the API call body) can be retrieved from your Paypa Plane merchant account in the Paypa Plane Admin app.
 1. Step through each request in the imported collection within _Postman_ to explore the available public APIs.
