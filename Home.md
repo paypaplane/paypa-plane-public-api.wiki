@@ -1,6 +1,6 @@
 This repository contains:
 
-1. Explanations around Paypa Plane's Public APIs
+1. Explanations around [Paypa Plane's Public APIs](https://developers.paypaplane.com/)
 1. An overview of Paypa Plane's data objects/models behind the APIs
 1. Sample Postman collections to help get started with Paypa Plane's Public APIs
 
