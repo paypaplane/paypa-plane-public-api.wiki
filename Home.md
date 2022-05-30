@@ -1,8 +1,9 @@
-This repository contains:
+This document contains:
 
 1. Explanations around [Paypa Plane's Public APIs](https://developers.paypaplane.com/)
 1. An overview of Paypa Plane's data objects/models behind the APIs
 1. Sample Postman collections to help get started with Paypa Plane's Public APIs
+1. Tools/resources to support the development of external applications to integrate with Paypa Plane
 
 ## Paypa Plane's Public APIs
 
@@ -58,3 +59,9 @@ To assist in getting started with Paypa Plane's Public APIs, a Postman collectio
 
 1. You will also need to update the `accountGuid` and `siteGuid` environment variables (see screenshot above) before being able to execute the `payment-requests` POST call. The `accountGuid` and `siteGuid` values (referenced as `accountId` and `siteId` respectively in the API call body) can be retrieved from your Paypa Plane merchant account in the Paypa Plane Admin app.
 1. Step through each request in the imported collection within _Postman_ to explore the available public APIs.
+
+## Tools/Resources
+
+1. [Calculating payments and stages](https://github.com/drivensystems/inline-examples/tree/master/javascript)
+
+It can be difficult to know how to structure the payment request stages as they can be as simple or complex as you like. This tool will help to construct the stages object and provide some examples of what’s possible (when not familiar with the UI or system).
